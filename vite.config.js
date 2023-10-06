@@ -19,24 +19,3 @@ export default defineConfig({
         },
     },
 });
-
-
-// export default defineConfig({
-//   build: {
-//     rollupOptions: {
-//       input: {
-//         main: resolve(__dirname, './js/*.js'),
-//       },
-//     },
-//   },
-//   css: {
-//     postcss: {
-//       plugins: [],
-//     },
-//   },
-//   resolve: {
-//     alias: {
-//       '@': resolve(__dirname, './js'),
-//     },
-//   },
-// });
